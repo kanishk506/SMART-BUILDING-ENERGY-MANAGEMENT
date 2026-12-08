@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the project report and the CU-BEMS dataset publication separately."
+title: "AI-Driven Energy Management and Demand Response for Smart Buildings Using Markov Decision Processes, with Grover-Search Scheduling"
+authors:
+  - family-names: "Nandan"
+    given-names: "Y. Kanishk"
+  - family-names: "Praneeth"
+    given-names: "B."

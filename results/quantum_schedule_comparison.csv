@@ -1,0 +1,5 @@
+method,window_cost,schedule_code,schedule (14h..21h)
+Always MED,207.761,43690,MED MED MED MED MED MED MED MED
+Thermostat rule,7.0,64,OFF OFF OFF LOW OFF OFF OFF OFF
+MDP-VI policy (closed loop),0.0,0,OFF OFF OFF OFF OFF OFF OFF OFF
+Grover/Durr-Hoyer optimum,0.0,0,OFF OFF OFF OFF OFF OFF OFF OFF

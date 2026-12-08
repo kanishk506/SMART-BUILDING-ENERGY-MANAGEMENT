@@ -1,0 +1,2 @@
+qubits,schedules,optimal_states,grover_k,grover_success,durr_hoyer_success,durr_hoyer_avg_calls,chsh,gate_check_err
+16,65536,1,201,0.9999882596461619,1.0,451.95,2.82842712474619,3.3306690738754696e-16

@@ -1,0 +1,6 @@
+,energy_kwh,cost,dr_kwh,peak_kw,comfort_dh,comfort_weighted,switches
+Always MED,48.0,328.0,8.0,16.7,132.89,131.051,1.0
+Thermostat rule,2.402,19.74,1.1,15.101,4.944,4.961,2.808
+MDP-VI (no DR term),0.009,0.064,0.0,14.704,6.267,5.946,0.009
+MDP-VI (with DR),0.009,0.064,0.0,14.704,6.267,5.946,0.009
+MDP Q-learning,0.037,0.283,0.018,14.724,6.226,5.939,0.037
